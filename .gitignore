@@ -1,0 +1,7 @@
+@"
+venv/
+__pycache__/
+*.pyc
+hadoop/
+data/yellow_tripdata_2024-01.parquet
+"@ | Out-File -Encoding utf8 .gitignore

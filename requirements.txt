@@ -1,0 +1,13 @@
+@"
+pyspark==3.5.3
+delta-spark==3.2.1
+duckdb
+great-expectations
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+requests
+pandas
+pyarrow
+"@ | Out-File -Encoding utf8 requirements.txt

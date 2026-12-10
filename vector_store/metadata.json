@@ -1,0 +1,1892 @@
+[
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 1,
+    "zone_id": 132,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2764,
+    "avg_fare": 62.91,
+    "total_revenue": 220411.75,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 132 recorded 2764 total trips with an average fare of $62.91, average trip distance of 15.83 miles, average tip of $8.85, and total revenue of $220411.75."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 2,
+    "zone_id": 79,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2101,
+    "avg_fare": 16.12,
+    "total_revenue": 50885.1,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 79 recorded 2101 total trips with an average fare of $16.12, average trip distance of 2.77 miles, average tip of $3.18, and total revenue of $50885.10."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 3,
+    "zone_id": 161,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2040,
+    "avg_fare": 19.78,
+    "total_revenue": 57039.05,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 161 recorded 2040 total trips with an average fare of $19.78, average trip distance of 3.44 miles, average tip of $3.05, and total revenue of $57039.05."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 4,
+    "zone_id": 48,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1721,
+    "avg_fare": 20.45,
+    "total_revenue": 49685.22,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 48 recorded 1721 total trips with an average fare of $20.45, average trip distance of 3.63 miles, average tip of $3.30, and total revenue of $49685.22."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 5,
+    "zone_id": 186,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1696,
+    "avg_fare": 18.14,
+    "total_revenue": 44252.94,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 186 recorded 1696 total trips with an average fare of $18.14, average trip distance of 2.94 miles, average tip of $3.20, and total revenue of $44252.94."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 6,
+    "zone_id": 237,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1522,
+    "avg_fare": 13.42,
+    "total_revenue": 31438.48,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 237 recorded 1522 total trips with an average fare of $13.42, average trip distance of 2.18 miles, average tip of $2.63, and total revenue of $31438.48."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 7,
+    "zone_id": 68,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1513,
+    "avg_fare": 19.64,
+    "total_revenue": 42519.14,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 68 recorded 1513 total trips with an average fare of $19.64, average trip distance of 3.12 miles, average tip of $3.44, and total revenue of $42519.14."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 8,
+    "zone_id": 239,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1506,
+    "avg_fare": 15.39,
+    "total_revenue": 34983.31,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 239 recorded 1506 total trips with an average fare of $15.39, average trip distance of 2.71 miles, average tip of $3.01, and total revenue of $34983.31."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 9,
+    "zone_id": 170,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1502,
+    "avg_fare": 17.67,
+    "total_revenue": 38892.96,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 170 recorded 1502 total trips with an average fare of $17.67, average trip distance of 2.96 miles, average tip of $3.00, and total revenue of $38892.96."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 10,
+    "zone_id": 142,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1501,
+    "avg_fare": 16.12,
+    "total_revenue": 36203.03,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 142 recorded 1501 total trips with an average fare of $16.12, average trip distance of 2.76 miles, average tip of $3.17, and total revenue of $36203.03."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 11,
+    "zone_id": 162,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1470,
+    "avg_fare": 17.69,
+    "total_revenue": 37823.74,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 162 recorded 1470 total trips with an average fare of $17.69, average trip distance of 3.10 miles, average tip of $3.05, and total revenue of $37823.74."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 12,
+    "zone_id": 138,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1465,
+    "avg_fare": 40.46,
+    "total_revenue": 91319.38,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 138 recorded 1465 total trips with an average fare of $40.46, average trip distance of 9.66 miles, average tip of $7.96, and total revenue of $91319.38."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 13,
+    "zone_id": 107,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1465,
+    "avg_fare": 15.14,
+    "total_revenue": 33793.89,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 107 recorded 1465 total trips with an average fare of $15.14, average trip distance of 2.60 miles, average tip of $3.01, and total revenue of $33793.89."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 14,
+    "zone_id": 230,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1409,
+    "avg_fare": 26.1,
+    "total_revenue": 50657.33,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 230 recorded 1409 total trips with an average fare of $26.10, average trip distance of 5.20 miles, average tip of $3.59, and total revenue of $50657.33."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 15,
+    "zone_id": 163,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1381,
+    "avg_fare": 20.58,
+    "total_revenue": 40177.7,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 163 recorded 1381 total trips with an average fare of $20.58, average trip distance of 3.71 miles, average tip of $3.31, and total revenue of $40177.70."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 16,
+    "zone_id": 164,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1368,
+    "avg_fare": 19.27,
+    "total_revenue": 37917.05,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 164 recorded 1368 total trips with an average fare of $19.27, average trip distance of 3.41 miles, average tip of $3.08, and total revenue of $37917.05."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 17,
+    "zone_id": 263,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1271,
+    "avg_fare": 13.6,
+    "total_revenue": 27113.65,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 263 recorded 1271 total trips with an average fare of $13.60, average trip distance of 2.50 miles, average tip of $2.90, and total revenue of $27113.65."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 18,
+    "zone_id": 141,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1213,
+    "avg_fare": 13.24,
+    "total_revenue": 25080.01,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 141 recorded 1213 total trips with an average fare of $13.24, average trip distance of 2.32 miles, average tip of $2.72, and total revenue of $25080.01."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 19,
+    "zone_id": 236,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1137,
+    "avg_fare": 13.2,
+    "total_revenue": 23346.07,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 236 recorded 1137 total trips with an average fare of $13.20, average trip distance of 2.30 miles, average tip of $2.74, and total revenue of $23346.07."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 20,
+    "zone_id": 234,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1137,
+    "avg_fare": 15.86,
+    "total_revenue": 26812.52,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 234 recorded 1137 total trips with an average fare of $15.86, average trip distance of 2.52 miles, average tip of $2.89, and total revenue of $26812.52."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 21,
+    "zone_id": 148,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1075,
+    "avg_fare": 19.23,
+    "total_revenue": 29527.73,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 148 recorded 1075 total trips with an average fare of $19.23, average trip distance of 3.42 miles, average tip of $3.28, and total revenue of $29527.73."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 22,
+    "zone_id": 249,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1066,
+    "avg_fare": 17.06,
+    "total_revenue": 26975.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 249 recorded 1066 total trips with an average fare of $17.06, average trip distance of 2.76 miles, average tip of $3.34, and total revenue of $26975.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 23,
+    "zone_id": 229,
+    "pickup_date": "2024-01-01",
+    "total_trips": 973,
+    "avg_fare": 14.32,
+    "total_revenue": 21309.14,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 229 recorded 973 total trips with an average fare of $14.32, average trip distance of 2.46 miles, average tip of $2.82, and total revenue of $21309.14."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 24,
+    "zone_id": 90,
+    "pickup_date": "2024-01-01",
+    "total_trips": 930,
+    "avg_fare": 16.99,
+    "total_revenue": 23377.06,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 90 recorded 930 total trips with an average fare of $16.99, average trip distance of 2.70 miles, average tip of $3.11, and total revenue of $23377.06."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 25,
+    "zone_id": 246,
+    "pickup_date": "2024-01-01",
+    "total_trips": 929,
+    "avg_fare": 18.05,
+    "total_revenue": 24249.56,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 246 recorded 929 total trips with an average fare of $18.05, average trip distance of 2.68 miles, average tip of $3.21, and total revenue of $24249.56."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 26,
+    "zone_id": 238,
+    "pickup_date": "2024-01-01",
+    "total_trips": 856,
+    "avg_fare": 13.72,
+    "total_revenue": 17784.45,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 238 recorded 856 total trips with an average fare of $13.72, average trip distance of 2.40 miles, average tip of $2.70, and total revenue of $17784.45."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 27,
+    "zone_id": 43,
+    "pickup_date": "2024-01-01",
+    "total_trips": 792,
+    "avg_fare": 15.93,
+    "total_revenue": 18558.73,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 43 recorded 792 total trips with an average fare of $15.93, average trip distance of 2.59 miles, average tip of $2.88, and total revenue of $18558.73."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 28,
+    "zone_id": 114,
+    "pickup_date": "2024-01-01",
+    "total_trips": 762,
+    "avg_fare": 16.45,
+    "total_revenue": 18639.84,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 114 recorded 762 total trips with an average fare of $16.45, average trip distance of 2.65 miles, average tip of $3.18, and total revenue of $18639.84."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 29,
+    "zone_id": 231,
+    "pickup_date": "2024-01-01",
+    "total_trips": 737,
+    "avg_fare": 20.1,
+    "total_revenue": 20966.78,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 231 recorded 737 total trips with an average fare of $20.10, average trip distance of 3.69 miles, average tip of $3.54, and total revenue of $20966.78."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 30,
+    "zone_id": 100,
+    "pickup_date": "2024-01-01",
+    "total_trips": 680,
+    "avg_fare": 21.58,
+    "total_revenue": 20230.04,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 100 recorded 680 total trips with an average fare of $21.58, average trip distance of 3.92 miles, average tip of $2.87, and total revenue of $20230.04."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 31,
+    "zone_id": 113,
+    "pickup_date": "2024-01-01",
+    "total_trips": 632,
+    "avg_fare": 15.6,
+    "total_revenue": 14667.93,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 113 recorded 632 total trips with an average fare of $15.60, average trip distance of 2.56 miles, average tip of $2.92, and total revenue of $14667.93."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 32,
+    "zone_id": 144,
+    "pickup_date": "2024-01-01",
+    "total_trips": 632,
+    "avg_fare": 17.41,
+    "total_revenue": 15952.55,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 144 recorded 632 total trips with an average fare of $17.41, average trip distance of 2.91 miles, average tip of $3.06, and total revenue of $15952.55."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 33,
+    "zone_id": 137,
+    "pickup_date": "2024-01-01",
+    "total_trips": 630,
+    "avg_fare": 14.36,
+    "total_revenue": 13783.02,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 137 recorded 630 total trips with an average fare of $14.36, average trip distance of 2.44 miles, average tip of $2.66, and total revenue of $13783.02."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 34,
+    "zone_id": 140,
+    "pickup_date": "2024-01-01",
+    "total_trips": 573,
+    "avg_fare": 13.98,
+    "total_revenue": 12503.15,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 140 recorded 573 total trips with an average fare of $13.98, average trip distance of 2.48 miles, average tip of $3.18, and total revenue of $12503.15."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 35,
+    "zone_id": 233,
+    "pickup_date": "2024-01-01",
+    "total_trips": 549,
+    "avg_fare": 19.21,
+    "total_revenue": 15334.35,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 233 recorded 549 total trips with an average fare of $19.21, average trip distance of 3.61 miles, average tip of $3.20, and total revenue of $15334.35."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 36,
+    "zone_id": 262,
+    "pickup_date": "2024-01-01",
+    "total_trips": 526,
+    "avg_fare": 15.94,
+    "total_revenue": 12571.98,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 262 recorded 526 total trips with an average fare of $15.94, average trip distance of 3.04 miles, average tip of $3.12, and total revenue of $12571.98."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 37,
+    "zone_id": 50,
+    "pickup_date": "2024-01-01",
+    "total_trips": 498,
+    "avg_fare": 19.15,
+    "total_revenue": 13485.24,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 50 recorded 498 total trips with an average fare of $19.15, average trip distance of 3.22 miles, average tip of $2.99, and total revenue of $13485.24."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 38,
+    "zone_id": 143,
+    "pickup_date": "2024-01-01",
+    "total_trips": 446,
+    "avg_fare": 14.48,
+    "total_revenue": 9795.76,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 143 recorded 446 total trips with an average fare of $14.48, average trip distance of 2.53 miles, average tip of $2.80, and total revenue of $9795.76."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 39,
+    "zone_id": 211,
+    "pickup_date": "2024-01-01",
+    "total_trips": 433,
+    "avg_fare": 17.99,
+    "total_revenue": 11187.96,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 211 recorded 433 total trips with an average fare of $17.99, average trip distance of 3.21 miles, average tip of $3.24, and total revenue of $11187.96."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 40,
+    "zone_id": 151,
+    "pickup_date": "2024-01-01",
+    "total_trips": 406,
+    "avg_fare": 15.7,
+    "total_revenue": 9118.33,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 151 recorded 406 total trips with an average fare of $15.70, average trip distance of 2.89 miles, average tip of $2.87, and total revenue of $9118.33."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 41,
+    "zone_id": 158,
+    "pickup_date": "2024-01-01",
+    "total_trips": 401,
+    "avg_fare": 19.99,
+    "total_revenue": 11538.18,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 158 recorded 401 total trips with an average fare of $19.99, average trip distance of 3.47 miles, average tip of $3.71, and total revenue of $11538.18."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 42,
+    "zone_id": 261,
+    "pickup_date": "2024-01-01",
+    "total_trips": 327,
+    "avg_fare": 24.39,
+    "total_revenue": 10635.62,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 261 recorded 327 total trips with an average fare of $24.39, average trip distance of 4.79 miles, average tip of $3.35, and total revenue of $10635.62."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 43,
+    "zone_id": 87,
+    "pickup_date": "2024-01-01",
+    "total_trips": 287,
+    "avg_fare": 23.0,
+    "total_revenue": 9027.99,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 87 recorded 287 total trips with an average fare of $23.00, average trip distance of 4.74 miles, average tip of $3.56, and total revenue of $9027.99."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 44,
+    "zone_id": 125,
+    "pickup_date": "2024-01-01",
+    "total_trips": 253,
+    "avg_fare": 20.44,
+    "total_revenue": 7322.56,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 125 recorded 253 total trips with an average fare of $20.44, average trip distance of 3.81 miles, average tip of $3.32, and total revenue of $7322.56."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 45,
+    "zone_id": 75,
+    "pickup_date": "2024-01-01",
+    "total_trips": 228,
+    "avg_fare": 14.38,
+    "total_revenue": 4540.25,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 75 recorded 228 total trips with an average fare of $14.38, average trip distance of 2.55 miles, average tip of $2.10, and total revenue of $4540.25."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 46,
+    "zone_id": 70,
+    "pickup_date": "2024-01-01",
+    "total_trips": 228,
+    "avg_fare": 39.14,
+    "total_revenue": 13485.66,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 70 recorded 228 total trips with an average fare of $39.14, average trip distance of 9.49 miles, average tip of $7.37, and total revenue of $13485.66."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 47,
+    "zone_id": 13,
+    "pickup_date": "2024-01-01",
+    "total_trips": 213,
+    "avg_fare": 25.59,
+    "total_revenue": 7368.6,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 13 recorded 213 total trips with an average fare of $25.59, average trip distance of 5.34 miles, average tip of $4.09, and total revenue of $7368.60."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 48,
+    "zone_id": 88,
+    "pickup_date": "2024-01-01",
+    "total_trips": 194,
+    "avg_fare": 23.97,
+    "total_revenue": 6212.43,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 88 recorded 194 total trips with an average fare of $23.97, average trip distance of 4.94 miles, average tip of $3.37, and total revenue of $6212.43."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 49,
+    "zone_id": 232,
+    "pickup_date": "2024-01-01",
+    "total_trips": 187,
+    "avg_fare": 20.75,
+    "total_revenue": 5350.05,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 232 recorded 187 total trips with an average fare of $20.75, average trip distance of 3.62 miles, average tip of $2.98, and total revenue of $5350.05."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 50,
+    "zone_id": 264,
+    "pickup_date": "2024-01-01",
+    "total_trips": 179,
+    "avg_fare": 22.64,
+    "total_revenue": 5680.51,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 264 recorded 179 total trips with an average fare of $22.64, average trip distance of 4.08 miles, average tip of $4.03, and total revenue of $5680.51."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 51,
+    "zone_id": 166,
+    "pickup_date": "2024-01-01",
+    "total_trips": 157,
+    "avg_fare": 14.64,
+    "total_revenue": 3152.21,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 166 recorded 157 total trips with an average fare of $14.64, average trip distance of 2.54 miles, average tip of $2.31, and total revenue of $3152.21."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 52,
+    "zone_id": 74,
+    "pickup_date": "2024-01-01",
+    "total_trips": 139,
+    "avg_fare": 13.79,
+    "total_revenue": 2557.2,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 74 recorded 139 total trips with an average fare of $13.79, average trip distance of 2.28 miles, average tip of $1.31, and total revenue of $2557.20."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 53,
+    "zone_id": 209,
+    "pickup_date": "2024-01-01",
+    "total_trips": 135,
+    "avg_fare": 22.95,
+    "total_revenue": 4292.52,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 209 recorded 135 total trips with an average fare of $22.95, average trip distance of 4.57 miles, average tip of $4.02, and total revenue of $4292.52."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 54,
+    "zone_id": 41,
+    "pickup_date": "2024-01-01",
+    "total_trips": 122,
+    "avg_fare": 17.06,
+    "total_revenue": 2796.97,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 41 recorded 122 total trips with an average fare of $17.06, average trip distance of 3.16 miles, average tip of $2.37, and total revenue of $2796.97."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 55,
+    "zone_id": 24,
+    "pickup_date": "2024-01-01",
+    "total_trips": 112,
+    "avg_fare": 15.02,
+    "total_revenue": 2445.64,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 24 recorded 112 total trips with an average fare of $15.02, average trip distance of 2.69 miles, average tip of $3.15, and total revenue of $2445.64."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 56,
+    "zone_id": 4,
+    "pickup_date": "2024-01-01",
+    "total_trips": 107,
+    "avg_fare": 22.55,
+    "total_revenue": 3355.96,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 4 recorded 107 total trips with an average fare of $22.55, average trip distance of 4.07 miles, average tip of $3.76, and total revenue of $3355.96."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 57,
+    "zone_id": 224,
+    "pickup_date": "2024-01-01",
+    "total_trips": 104,
+    "avg_fare": 17.21,
+    "total_revenue": 2652.42,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 224 recorded 104 total trips with an average fare of $17.21, average trip distance of 2.94 miles, average tip of $3.20, and total revenue of $2652.42."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 58,
+    "zone_id": 45,
+    "pickup_date": "2024-01-01",
+    "total_trips": 94,
+    "avg_fare": 19.45,
+    "total_revenue": 2545.57,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 45 recorded 94 total trips with an average fare of $19.45, average trip distance of 3.63 miles, average tip of $3.11, and total revenue of $2545.57."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 59,
+    "zone_id": 12,
+    "pickup_date": "2024-01-01",
+    "total_trips": 63,
+    "avg_fare": 22.6,
+    "total_revenue": 1864.85,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 12 recorded 63 total trips with an average fare of $22.60, average trip distance of 4.41 miles, average tip of $2.55, and total revenue of $1864.85."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 60,
+    "zone_id": 255,
+    "pickup_date": "2024-01-01",
+    "total_trips": 60,
+    "avg_fare": 22.75,
+    "total_revenue": 1886.54,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 255 recorded 60 total trips with an average fare of $22.75, average trip distance of 4.20 miles, average tip of $4.59, and total revenue of $1886.54."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 61,
+    "zone_id": 116,
+    "pickup_date": "2024-01-01",
+    "total_trips": 56,
+    "avg_fare": 18.43,
+    "total_revenue": 1315.35,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 116 recorded 56 total trips with an average fare of $18.43, average trip distance of 3.51 miles, average tip of $1.87, and total revenue of $1315.35."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 62,
+    "zone_id": 256,
+    "pickup_date": "2024-01-01",
+    "total_trips": 55,
+    "avg_fare": 21.69,
+    "total_revenue": 1634.57,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 256 recorded 55 total trips with an average fare of $21.69, average trip distance of 4.18 miles, average tip of $4.15, and total revenue of $1634.57."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 63,
+    "zone_id": 65,
+    "pickup_date": "2024-01-01",
+    "total_trips": 54,
+    "avg_fare": 27.13,
+    "total_revenue": 1820.56,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 65 recorded 54 total trips with an average fare of $27.13, average trip distance of 5.57 miles, average tip of $2.78, and total revenue of $1820.56."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 64,
+    "zone_id": 244,
+    "pickup_date": "2024-01-01",
+    "total_trips": 53,
+    "avg_fare": 17.02,
+    "total_revenue": 1117.92,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 244 recorded 53 total trips with an average fare of $17.02, average trip distance of 3.01 miles, average tip of $1.53, and total revenue of $1117.92."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 65,
+    "zone_id": 226,
+    "pickup_date": "2024-01-01",
+    "total_trips": 48,
+    "avg_fare": 43.51,
+    "total_revenue": 2436.74,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 226 recorded 48 total trips with an average fare of $43.51, average trip distance of 6.52 miles, average tip of $3.64, and total revenue of $2436.74."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 66,
+    "zone_id": 145,
+    "pickup_date": "2024-01-01",
+    "total_trips": 48,
+    "avg_fare": 39.83,
+    "total_revenue": 2441.57,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 145 recorded 48 total trips with an average fare of $39.83, average trip distance of 4.91 miles, average tip of $6.15, and total revenue of $2441.57."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 67,
+    "zone_id": 80,
+    "pickup_date": "2024-01-01",
+    "total_trips": 45,
+    "avg_fare": 26.23,
+    "total_revenue": 1587.96,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 80 recorded 45 total trips with an average fare of $26.23, average trip distance of 5.24 miles, average tip of $5.08, and total revenue of $1587.96."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 68,
+    "zone_id": 7,
+    "pickup_date": "2024-01-01",
+    "total_trips": 42,
+    "avg_fare": 25.83,
+    "total_revenue": 1411.06,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 7 recorded 42 total trips with an average fare of $25.83, average trip distance of 4.38 miles, average tip of $4.80, and total revenue of $1411.06."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 69,
+    "zone_id": 42,
+    "pickup_date": "2024-01-01",
+    "total_trips": 41,
+    "avg_fare": 16.85,
+    "total_revenue": 924.2,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 42 recorded 41 total trips with an average fare of $16.85, average trip distance of 3.01 miles, average tip of $2.74, and total revenue of $924.20."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 70,
+    "zone_id": 112,
+    "pickup_date": "2024-01-01",
+    "total_trips": 35,
+    "avg_fare": 22.42,
+    "total_revenue": 1112.89,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 112 recorded 35 total trips with an average fare of $22.42, average trip distance of 4.28 miles, average tip of $5.00, and total revenue of $1112.89."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 71,
+    "zone_id": 66,
+    "pickup_date": "2024-01-01",
+    "total_trips": 30,
+    "avg_fare": 27.74,
+    "total_revenue": 1073.48,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 66 recorded 30 total trips with an average fare of $27.74, average trip distance of 4.88 miles, average tip of $4.26, and total revenue of $1073.48."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 72,
+    "zone_id": 97,
+    "pickup_date": "2024-01-01",
+    "total_trips": 29,
+    "avg_fare": 26.51,
+    "total_revenue": 964.02,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 97 recorded 29 total trips with an average fare of $26.51, average trip distance of 4.83 miles, average tip of $3.28, and total revenue of $964.02."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 73,
+    "zone_id": 265,
+    "pickup_date": "2024-01-01",
+    "total_trips": 24,
+    "avg_fare": 69.91,
+    "total_revenue": 1838.51,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 265 recorded 24 total trips with an average fare of $69.91, average trip distance of 6.24 miles, average tip of $2.70, and total revenue of $1838.51."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 74,
+    "zone_id": 181,
+    "pickup_date": "2024-01-01",
+    "total_trips": 24,
+    "avg_fare": 21.72,
+    "total_revenue": 676.91,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 181 recorded 24 total trips with an average fare of $21.72, average trip distance of 4.37 miles, average tip of $3.59, and total revenue of $676.91."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 75,
+    "zone_id": 152,
+    "pickup_date": "2024-01-01",
+    "total_trips": 24,
+    "avg_fare": 21.88,
+    "total_revenue": 648.78,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 152 recorded 24 total trips with an average fare of $21.88, average trip distance of 4.34 miles, average tip of $1.67, and total revenue of $648.78."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 76,
+    "zone_id": 33,
+    "pickup_date": "2024-01-01",
+    "total_trips": 23,
+    "avg_fare": 24.37,
+    "total_revenue": 727.5,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 33 recorded 23 total trips with an average fare of $24.37, average trip distance of 4.63 miles, average tip of $4.54, and total revenue of $727.50."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 77,
+    "zone_id": 146,
+    "pickup_date": "2024-01-01",
+    "total_trips": 23,
+    "avg_fare": 17.4,
+    "total_revenue": 542.28,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 146 recorded 23 total trips with an average fare of $17.40, average trip distance of 3.34 miles, average tip of $2.49, and total revenue of $542.28."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 78,
+    "zone_id": 25,
+    "pickup_date": "2024-01-01",
+    "total_trips": 21,
+    "avg_fare": 20.85,
+    "total_revenue": 592.28,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 25 recorded 21 total trips with an average fare of $20.85, average trip distance of 4.06 miles, average tip of $3.90, and total revenue of $592.28."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 79,
+    "zone_id": 10,
+    "pickup_date": "2024-01-01",
+    "total_trips": 19,
+    "avg_fare": 59.53,
+    "total_revenue": 1429.07,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 10 recorded 19 total trips with an average fare of $59.53, average trip distance of 11.12 miles, average tip of $9.53, and total revenue of $1429.07."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 80,
+    "zone_id": 260,
+    "pickup_date": "2024-01-01",
+    "total_trips": 17,
+    "avg_fare": 23.3,
+    "total_revenue": 500.72,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 260 recorded 17 total trips with an average fare of $23.30, average trip distance of 3.57 miles, average tip of $2.98, and total revenue of $500.72."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 81,
+    "zone_id": 129,
+    "pickup_date": "2024-01-01",
+    "total_trips": 15,
+    "avg_fare": 44.93,
+    "total_revenue": 874.97,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 129 recorded 15 total trips with an average fare of $44.93, average trip distance of 4.54 miles, average tip of $6.12, and total revenue of $874.97."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 82,
+    "zone_id": 216,
+    "pickup_date": "2024-01-01",
+    "total_trips": 14,
+    "avg_fare": 62.08,
+    "total_revenue": 1047.36,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 216 recorded 14 total trips with an average fare of $62.08, average trip distance of 10.00 miles, average tip of $7.41, and total revenue of $1047.36."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 83,
+    "zone_id": 93,
+    "pickup_date": "2024-01-01",
+    "total_trips": 14,
+    "avg_fare": 74.31,
+    "total_revenue": 1244.47,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 93 recorded 14 total trips with an average fare of $74.31, average trip distance of 9.10 miles, average tip of $8.41, and total revenue of $1244.47."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 84,
+    "zone_id": 243,
+    "pickup_date": "2024-01-01",
+    "total_trips": 14,
+    "avg_fare": 21.54,
+    "total_revenue": 367.1,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 243 recorded 14 total trips with an average fare of $21.54, average trip distance of 2.23 miles, average tip of $2.17, and total revenue of $367.10."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 85,
+    "zone_id": 179,
+    "pickup_date": "2024-01-01",
+    "total_trips": 13,
+    "avg_fare": 24.04,
+    "total_revenue": 364.76,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 179 recorded 13 total trips with an average fare of $24.04, average trip distance of 5.76 miles, average tip of $1.06, and total revenue of $364.76."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 86,
+    "zone_id": 49,
+    "pickup_date": "2024-01-01",
+    "total_trips": 12,
+    "avg_fare": 30.46,
+    "total_revenue": 443.72,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 49 recorded 12 total trips with an average fare of $30.46, average trip distance of 5.87 miles, average tip of $3.02, and total revenue of $443.72."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 87,
+    "zone_id": 223,
+    "pickup_date": "2024-01-01",
+    "total_trips": 12,
+    "avg_fare": 36.73,
+    "total_revenue": 556.64,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 223 recorded 12 total trips with an average fare of $36.73, average trip distance of 4.52 miles, average tip of $3.73, and total revenue of $556.64."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 88,
+    "zone_id": 17,
+    "pickup_date": "2024-01-01",
+    "total_trips": 11,
+    "avg_fare": 21.27,
+    "total_revenue": 297.01,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 17 recorded 11 total trips with an average fare of $21.27, average trip distance of 4.13 miles, average tip of $2.73, and total revenue of $297.01."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 89,
+    "zone_id": 189,
+    "pickup_date": "2024-01-01",
+    "total_trips": 11,
+    "avg_fare": 17.45,
+    "total_revenue": 252.04,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 189 recorded 11 total trips with an average fare of $17.45, average trip distance of 3.16 miles, average tip of $2.38, and total revenue of $252.04."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 90,
+    "zone_id": 37,
+    "pickup_date": "2024-01-01",
+    "total_trips": 10,
+    "avg_fare": 28.93,
+    "total_revenue": 361.13,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 37 recorded 10 total trips with an average fare of $28.93, average trip distance of 3.64 miles, average tip of $4.38, and total revenue of $361.13."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 91,
+    "zone_id": 215,
+    "pickup_date": "2024-01-01",
+    "total_trips": 9,
+    "avg_fare": 51.93,
+    "total_revenue": 586.75,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 215 recorded 9 total trips with an average fare of $51.93, average trip distance of 12.32 miles, average tip of $6.13, and total revenue of $586.75."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 92,
+    "zone_id": 36,
+    "pickup_date": "2024-01-01",
+    "total_trips": 9,
+    "avg_fare": 30.96,
+    "total_revenue": 331.66,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 36 recorded 9 total trips with an average fare of $30.96, average trip distance of 5.32 miles, average tip of $3.01, and total revenue of $331.66."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 93,
+    "zone_id": 28,
+    "pickup_date": "2024-01-01",
+    "total_trips": 9,
+    "avg_fare": 59.78,
+    "total_revenue": 710.49,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 28 recorded 9 total trips with an average fare of $59.78, average trip distance of 10.96 miles, average tip of $10.05, and total revenue of $710.49."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 94,
+    "zone_id": 127,
+    "pickup_date": "2024-01-01",
+    "total_trips": 8,
+    "avg_fare": 16.34,
+    "total_revenue": 156.64,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 127 recorded 8 total trips with an average fare of $16.34, average trip distance of 3.55 miles, average tip of $0.25, and total revenue of $156.64."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 95,
+    "zone_id": 82,
+    "pickup_date": "2024-01-01",
+    "total_trips": 8,
+    "avg_fare": 31.09,
+    "total_revenue": 316.5,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 82 recorded 8 total trips with an average fare of $31.09, average trip distance of 4.18 miles, average tip of $4.30, and total revenue of $316.50."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 96,
+    "zone_id": 168,
+    "pickup_date": "2024-01-01",
+    "total_trips": 8,
+    "avg_fare": 20.93,
+    "total_revenue": 201.14,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 168 recorded 8 total trips with an average fare of $20.93, average trip distance of 3.33 miles, average tip of $1.47, and total revenue of $201.14."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 97,
+    "zone_id": 225,
+    "pickup_date": "2024-01-01",
+    "total_trips": 8,
+    "avg_fare": 38.21,
+    "total_revenue": 388.08,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 225 recorded 8 total trips with an average fare of $38.21, average trip distance of 6.17 miles, average tip of $6.75, and total revenue of $388.08."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 98,
+    "zone_id": 193,
+    "pickup_date": "2024-01-01",
+    "total_trips": 8,
+    "avg_fare": 28.38,
+    "total_revenue": 266.18,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 193 recorded 8 total trips with an average fare of $28.38, average trip distance of 6.65 miles, average tip of $1.90, and total revenue of $266.18."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 99,
+    "zone_id": 219,
+    "pickup_date": "2024-01-01",
+    "total_trips": 7,
+    "avg_fare": 73.29,
+    "total_revenue": 653.49,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 219 recorded 7 total trips with an average fare of $73.29, average trip distance of 14.87 miles, average tip of $12.08, and total revenue of $653.49."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 100,
+    "zone_id": 40,
+    "pickup_date": "2024-01-01",
+    "total_trips": 6,
+    "avg_fare": 34.85,
+    "total_revenue": 252.46,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 40 recorded 6 total trips with an average fare of $34.85, average trip distance of 7.92 miles, average tip of $3.23, and total revenue of $252.46."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 101,
+    "zone_id": 61,
+    "pickup_date": "2024-01-01",
+    "total_trips": 6,
+    "avg_fare": 18.63,
+    "total_revenue": 133.92,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 61 recorded 6 total trips with an average fare of $18.63, average trip distance of 3.26 miles, average tip of $1.69, and total revenue of $133.92."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 102,
+    "zone_id": 197,
+    "pickup_date": "2024-01-01",
+    "total_trips": 6,
+    "avg_fare": 63.77,
+    "total_revenue": 415.75,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 197 recorded 6 total trips with an average fare of $63.77, average trip distance of 9.39 miles, average tip of $3.20, and total revenue of $415.75."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 103,
+    "zone_id": 130,
+    "pickup_date": "2024-01-01",
+    "total_trips": 6,
+    "avg_fare": 43.08,
+    "total_revenue": 334.36,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 130 recorded 6 total trips with an average fare of $43.08, average trip distance of 9.65 miles, average tip of $8.00, and total revenue of $334.36."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 104,
+    "zone_id": 78,
+    "pickup_date": "2024-01-01",
+    "total_trips": 5,
+    "avg_fare": 24.7,
+    "total_revenue": 138.5,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 78 recorded 5 total trips with an average fare of $24.70, average trip distance of 5.27 miles, average tip of $0.40, and total revenue of $138.50."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 105,
+    "zone_id": 228,
+    "pickup_date": "2024-01-01",
+    "total_trips": 5,
+    "avg_fare": 48.08,
+    "total_revenue": 300.58,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 228 recorded 5 total trips with an average fare of $48.08, average trip distance of 11.38 miles, average tip of $7.74, and total revenue of $300.58."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 106,
+    "zone_id": 157,
+    "pickup_date": "2024-01-01",
+    "total_trips": 5,
+    "avg_fare": 54.18,
+    "total_revenue": 349.6,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 157 recorded 5 total trips with an average fare of $54.18, average trip distance of 7.36 miles, average tip of $11.65, and total revenue of $349.60."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 107,
+    "zone_id": 69,
+    "pickup_date": "2024-01-01",
+    "total_trips": 5,
+    "avg_fare": 14.2,
+    "total_revenue": 82.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 69 recorded 5 total trips with an average fare of $14.20, average trip distance of 1.88 miles, average tip of $0.40, and total revenue of $82.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 108,
+    "zone_id": 83,
+    "pickup_date": "2024-01-01",
+    "total_trips": 5,
+    "avg_fare": 30.03,
+    "total_revenue": 159.15,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 83 recorded 5 total trips with an average fare of $30.03, average trip distance of 4.33 miles, average tip of $0.20, and total revenue of $159.15."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 109,
+    "zone_id": 14,
+    "pickup_date": "2024-01-01",
+    "total_trips": 4,
+    "avg_fare": 24.65,
+    "total_revenue": 125.98,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 14 recorded 4 total trips with an average fare of $24.65, average trip distance of 1.25 miles, average tip of $1.50, and total revenue of $125.98."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 110,
+    "zone_id": 202,
+    "pickup_date": "2024-01-01",
+    "total_trips": 4,
+    "avg_fare": 28.9,
+    "total_revenue": 170.36,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 202 recorded 4 total trips with an average fare of $28.90, average trip distance of 5.98 miles, average tip of $7.58, and total revenue of $170.36."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 111,
+    "zone_id": 217,
+    "pickup_date": "2024-01-01",
+    "total_trips": 4,
+    "avg_fare": 67.73,
+    "total_revenue": 351.27,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 217 recorded 4 total trips with an average fare of $67.73, average trip distance of 14.00 miles, average tip of $15.98, and total revenue of $351.27."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 112,
+    "zone_id": 89,
+    "pickup_date": "2024-01-01",
+    "total_trips": 4,
+    "avg_fare": 50.68,
+    "total_revenue": 246.33,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 89 recorded 4 total trips with an average fare of $50.68, average trip distance of 8.85 miles, average tip of $5.06, and total revenue of $246.33."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 113,
+    "zone_id": 190,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 29.37,
+    "total_revenue": 112.44,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 190 recorded 3 total trips with an average fare of $29.37, average trip distance of 4.71 miles, average tip of $5.11, and total revenue of $112.44."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 114,
+    "zone_id": 52,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 26.33,
+    "total_revenue": 110.51,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 52 recorded 3 total trips with an average fare of $26.33, average trip distance of 5.89 miles, average tip of $6.67, and total revenue of $110.51."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 115,
+    "zone_id": 194,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 57.66,
+    "total_revenue": 202.99,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 194 recorded 3 total trips with an average fare of $57.66, average trip distance of 4.30 miles, average tip of $5.52, and total revenue of $202.99."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 116,
+    "zone_id": 136,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 17.07,
+    "total_revenue": 57.7,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 136 recorded 3 total trips with an average fare of $17.07, average trip distance of 3.63 miles, average tip of $0.00, and total revenue of $57.70."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 117,
+    "zone_id": 106,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 19.57,
+    "total_revenue": 87.87,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 106 recorded 3 total trips with an average fare of $19.57, average trip distance of 4.03 miles, average tip of $5.56, and total revenue of $87.87."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 118,
+    "zone_id": 159,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 12.77,
+    "total_revenue": 43.8,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 159 recorded 3 total trips with an average fare of $12.77, average trip distance of 1.42 miles, average tip of $0.00, and total revenue of $43.80."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 119,
+    "zone_id": 198,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 29.6,
+    "total_revenue": 111.76,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 198 recorded 3 total trips with an average fare of $29.60, average trip distance of 5.93 miles, average tip of $5.15, and total revenue of $111.76."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 120,
+    "zone_id": 95,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 8.9,
+    "total_revenue": 34.7,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 95 recorded 3 total trips with an average fare of $8.90, average trip distance of 1.19 miles, average tip of $0.00, and total revenue of $34.70."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 121,
+    "zone_id": 247,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 12.1,
+    "total_revenue": 43.8,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 247 recorded 3 total trips with an average fare of $12.10, average trip distance of 2.04 miles, average tip of $0.00, and total revenue of $43.80."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 122,
+    "zone_id": 34,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 23.77,
+    "total_revenue": 89.3,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 34 recorded 3 total trips with an average fare of $23.77, average trip distance of 5.53 miles, average tip of $2.67, and total revenue of $89.30."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 123,
+    "zone_id": 178,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 11.8,
+    "total_revenue": 40.9,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 178 recorded 3 total trips with an average fare of $11.80, average trip distance of 1.58 miles, average tip of $0.00, and total revenue of $40.90."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 124,
+    "zone_id": 86,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 59.5,
+    "total_revenue": 203.82,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 86 recorded 3 total trips with an average fare of $59.50, average trip distance of 14.17 miles, average tip of $0.00, and total revenue of $203.82."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 125,
+    "zone_id": 1,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 75.67,
+    "total_revenue": 271.8,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 1 recorded 3 total trips with an average fare of $75.67, average trip distance of 5.69 miles, average tip of $13.93, and total revenue of $271.80."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 126,
+    "zone_id": 76,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 29.37,
+    "total_revenue": 115.66,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 76 recorded 3 total trips with an average fare of $29.37, average trip distance of 6.29 miles, average tip of $6.02, and total revenue of $115.66."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 127,
+    "zone_id": 134,
+    "pickup_date": "2024-01-01",
+    "total_trips": 3,
+    "avg_fare": 70.0,
+    "total_revenue": 282.2,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 134 recorded 3 total trips with an average fare of $70.00, average trip distance of 8.15 miles, average tip of $13.96, and total revenue of $282.20."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 128,
+    "zone_id": 131,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 61.45,
+    "total_revenue": 138.28,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 131 recorded 2 total trips with an average fare of $61.45, average trip distance of 16.17 miles, average tip of $4.44, and total revenue of $138.28."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 129,
+    "zone_id": 39,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 27.4,
+    "total_revenue": 61.8,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 39 recorded 2 total trips with an average fare of $27.40, average trip distance of 5.72 miles, average tip of $1.50, and total revenue of $61.80."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 130,
+    "zone_id": 47,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 29.25,
+    "total_revenue": 65.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 47 recorded 2 total trips with an average fare of $29.25, average trip distance of 6.19 miles, average tip of $0.00, and total revenue of $65.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 131,
+    "zone_id": 169,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 17.35,
+    "total_revenue": 39.7,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 169 recorded 2 total trips with an average fare of $17.35, average trip distance of 3.27 miles, average tip of $0.00, and total revenue of $39.70."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 132,
+    "zone_id": 123,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 10.35,
+    "total_revenue": 25.7,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 123 recorded 2 total trips with an average fare of $10.35, average trip distance of 1.86 miles, average tip of $0.00, and total revenue of $25.70."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 133,
+    "zone_id": 195,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 25.75,
+    "total_revenue": 74.69,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 195 recorded 2 total trips with an average fare of $25.75, average trip distance of 6.23 miles, average tip of $4.38, and total revenue of $74.69."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 134,
+    "zone_id": 19,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 59.75,
+    "total_revenue": 122.55,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 19 recorded 2 total trips with an average fare of $59.75, average trip distance of 6.78 miles, average tip of $0.03, and total revenue of $122.55."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 135,
+    "zone_id": 188,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 47.1,
+    "total_revenue": 106.7,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 188 recorded 2 total trips with an average fare of $47.10, average trip distance of 10.08 miles, average tip of $0.00, and total revenue of $106.70."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 136,
+    "zone_id": 91,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 34.5,
+    "total_revenue": 72.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 91 recorded 2 total trips with an average fare of $34.50, average trip distance of 9.10 miles, average tip of $0.00, and total revenue of $72.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 137,
+    "zone_id": 72,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 28.0,
+    "total_revenue": 59.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 72 recorded 2 total trips with an average fare of $28.00, average trip distance of 5.60 miles, average tip of $0.00, and total revenue of $59.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 138,
+    "zone_id": 196,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 47.35,
+    "total_revenue": 124.33,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 196 recorded 2 total trips with an average fare of $47.35, average trip distance of 6.96 miles, average tip of $8.10, and total revenue of $124.33."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 139,
+    "zone_id": 119,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 46.0,
+    "total_revenue": 108.88,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 119 recorded 2 total trips with an average fare of $46.00, average trip distance of 14.15 miles, average tip of $0.00, and total revenue of $108.88."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 140,
+    "zone_id": 126,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 26.3,
+    "total_revenue": 55.1,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 126 recorded 2 total trips with an average fare of $26.30, average trip distance of 3.29 miles, average tip of $0.00, and total revenue of $55.10."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 141,
+    "zone_id": 235,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 25.75,
+    "total_revenue": 54.5,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 235 recorded 2 total trips with an average fare of $25.75, average trip distance of 4.50 miles, average tip of $0.00, and total revenue of $54.50."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 142,
+    "zone_id": 207,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 34.5,
+    "total_revenue": 101.18,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 207 recorded 2 total trips with an average fare of $34.50, average trip distance of 7.96 miles, average tip of $14.59, and total revenue of $101.18."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 143,
+    "zone_id": 160,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 66.25,
+    "total_revenue": 152.6,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 160 recorded 2 total trips with an average fare of $66.25, average trip distance of 12.80 miles, average tip of $8.80, and total revenue of $152.60."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 144,
+    "zone_id": 56,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 28.0,
+    "total_revenue": 59.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 56 recorded 2 total trips with an average fare of $28.00, average trip distance of 6.35 miles, average tip of $0.00, and total revenue of $59.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 145,
+    "zone_id": 124,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 37.65,
+    "total_revenue": 83.3,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 124 recorded 2 total trips with an average fare of $37.65, average trip distance of 9.67 miles, average tip of $0.00, and total revenue of $83.30."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 146,
+    "zone_id": 241,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 55.0,
+    "total_revenue": 142.81,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 241 recorded 2 total trips with an average fare of $55.00, average trip distance of 16.55 miles, average tip of $0.00, and total revenue of $142.81."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 147,
+    "zone_id": 205,
+    "pickup_date": "2024-01-01",
+    "total_trips": 2,
+    "avg_fare": 49.5,
+    "total_revenue": 102.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 205 recorded 2 total trips with an average fare of $49.50, average trip distance of 11.94 miles, average tip of $0.00, and total revenue of $102.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 148,
+    "zone_id": 63,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 31.5,
+    "total_revenue": 34.25,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 63 recorded 1 total trips with an average fare of $31.50, average trip distance of 0.01 miles, average tip of $0.00, and total revenue of $34.25."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 149,
+    "zone_id": 18,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 5.8,
+    "total_revenue": 8.3,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 18 recorded 1 total trips with an average fare of $5.80, average trip distance of 0.60 miles, average tip of $0.00, and total revenue of $8.30."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 150,
+    "zone_id": 20,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 7.9,
+    "total_revenue": 10.4,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 20 recorded 1 total trips with an average fare of $7.90, average trip distance of 1.10 miles, average tip of $0.00, and total revenue of $10.40."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 151,
+    "zone_id": 242,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 15.5,
+    "total_revenue": 17.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 242 recorded 1 total trips with an average fare of $15.50, average trip distance of 0.40 miles, average tip of $0.00, and total revenue of $17.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 152,
+    "zone_id": 81,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 8.6,
+    "total_revenue": 11.1,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 81 recorded 1 total trips with an average fare of $8.60, average trip distance of 1.38 miles, average tip of $0.00, and total revenue of $11.10."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 153,
+    "zone_id": 153,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 5.1,
+    "total_revenue": 7.6,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 153 recorded 1 total trips with an average fare of $5.10, average trip distance of 0.36 miles, average tip of $0.00, and total revenue of $7.60."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 154,
+    "zone_id": 94,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 15.6,
+    "total_revenue": 18.1,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 94 recorded 1 total trips with an average fare of $15.60, average trip distance of 2.31 miles, average tip of $0.00, and total revenue of $18.10."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 155,
+    "zone_id": 227,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 13.5,
+    "total_revenue": 16.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 227 recorded 1 total trips with an average fare of $13.50, average trip distance of 1.99 miles, average tip of $0.00, and total revenue of $16.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 156,
+    "zone_id": 251,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 70.2,
+    "total_revenue": 106.74,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 251 recorded 1 total trips with an average fare of $70.20, average trip distance of 17.60 miles, average tip of $24.60, and total revenue of $106.74."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 157,
+    "zone_id": 173,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 8.6,
+    "total_revenue": 13.6,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 173 recorded 1 total trips with an average fare of $8.60, average trip distance of 0.69 miles, average tip of $0.00, and total revenue of $13.60."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 158,
+    "zone_id": 117,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 5.1,
+    "total_revenue": 10.6,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 117 recorded 1 total trips with an average fare of $5.10, average trip distance of 0.70 miles, average tip of $3.00, and total revenue of $10.60."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 159,
+    "zone_id": 22,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 13.5,
+    "total_revenue": 19.2,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 22 recorded 1 total trips with an average fare of $13.50, average trip distance of 2.50 miles, average tip of $3.20, and total revenue of $19.20."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 160,
+    "zone_id": 248,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 10.7,
+    "total_revenue": 13.2,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 248 recorded 1 total trips with an average fare of $10.70, average trip distance of 1.46 miles, average tip of $0.00, and total revenue of $13.20."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 161,
+    "zone_id": 111,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 89.0,
+    "total_revenue": 90.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 111 recorded 1 total trips with an average fare of $89.00, average trip distance of 5.30 miles, average tip of $0.00, and total revenue of $90.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 162,
+    "zone_id": 32,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 56.5,
+    "total_revenue": 64.94,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 32 recorded 1 total trips with an average fare of $56.50, average trip distance of 16.10 miles, average tip of $0.00, and total revenue of $64.94."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 163,
+    "zone_id": 62,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 35.5,
+    "total_revenue": 37.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 62 recorded 1 total trips with an average fare of $35.50, average trip distance of 8.80 miles, average tip of $0.00, and total revenue of $37.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 164,
+    "zone_id": 64,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 27.5,
+    "total_revenue": 29.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 64 recorded 1 total trips with an average fare of $27.50, average trip distance of 7.14 miles, average tip of $0.00, and total revenue of $29.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 165,
+    "zone_id": 222,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 18.5,
+    "total_revenue": 20.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 222 recorded 1 total trips with an average fare of $18.50, average trip distance of 1.90 miles, average tip of $0.00, and total revenue of $20.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 166,
+    "zone_id": 180,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 70.0,
+    "total_revenue": 78.44,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 180 recorded 1 total trips with an average fare of $70.00, average trip distance of 21.85 miles, average tip of $0.00, and total revenue of $78.44."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 167,
+    "zone_id": 165,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 25.5,
+    "total_revenue": 27.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 165 recorded 1 total trips with an average fare of $25.50, average trip distance of 5.20 miles, average tip of $0.00, and total revenue of $27.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 168,
+    "zone_id": 121,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 86.3,
+    "total_revenue": 87.8,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 121 recorded 1 total trips with an average fare of $86.30, average trip distance of 20.95 miles, average tip of $0.00, and total revenue of $87.80."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 169,
+    "zone_id": 177,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 59.0,
+    "total_revenue": 72.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 177 recorded 1 total trips with an average fare of $59.00, average trip distance of 0.21 miles, average tip of $12.00, and total revenue of $72.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 170,
+    "zone_id": 212,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 22.6,
+    "total_revenue": 24.1,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 212 recorded 1 total trips with an average fare of $22.60, average trip distance of 5.52 miles, average tip of $0.00, and total revenue of $24.10."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 171,
+    "zone_id": 67,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 54.1,
+    "total_revenue": 69.72,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 67 recorded 1 total trips with an average fare of $54.10, average trip distance of 11.77 miles, average tip of $11.62, and total revenue of $69.72."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 172,
+    "zone_id": 257,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 19.8,
+    "total_revenue": 26.3,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 257 recorded 1 total trips with an average fare of $19.80, average trip distance of 4.20 miles, average tip of $5.00, and total revenue of $26.30."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 173,
+    "zone_id": 258,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 51.5,
+    "total_revenue": 59.94,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 258 recorded 1 total trips with an average fare of $51.50, average trip distance of 12.80 miles, average tip of $0.00, and total revenue of $59.94."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 174,
+    "zone_id": 55,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 41.5,
+    "total_revenue": 48.2,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 55 recorded 1 total trips with an average fare of $41.50, average trip distance of 12.00 miles, average tip of $0.00, and total revenue of $48.20."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 175,
+    "zone_id": 108,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 72.5,
+    "total_revenue": 80.94,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 108 recorded 1 total trips with an average fare of $72.50, average trip distance of 23.30 miles, average tip of $0.00, and total revenue of $80.94."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 176,
+    "zone_id": 77,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 18.5,
+    "total_revenue": 20.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 77 recorded 1 total trips with an average fare of $18.50, average trip distance of 2.10 miles, average tip of $0.00, and total revenue of $20.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 177,
+    "zone_id": 167,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 38.5,
+    "total_revenue": 40.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 167 recorded 1 total trips with an average fare of $38.50, average trip distance of 11.90 miles, average tip of $0.00, and total revenue of $40.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 178,
+    "zone_id": 254,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 69.5,
+    "total_revenue": 77.94,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 254 recorded 1 total trips with an average fare of $69.50, average trip distance of 23.90 miles, average tip of $0.00, and total revenue of $77.94."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 179,
+    "zone_id": 135,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 28.5,
+    "total_revenue": 30.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 135 recorded 1 total trips with an average fare of $28.50, average trip distance of 4.00 miles, average tip of $0.00, and total revenue of $30.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 180,
+    "zone_id": 250,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 71.5,
+    "total_revenue": 79.94,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 250 recorded 1 total trips with an average fare of $71.50, average trip distance of 24.90 miles, average tip of $0.00, and total revenue of $79.94."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 181,
+    "zone_id": 218,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 20.5,
+    "total_revenue": 22.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 218 recorded 1 total trips with an average fare of $20.50, average trip distance of 9.60 miles, average tip of $0.00, and total revenue of $22.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 182,
+    "zone_id": 252,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 104.0,
+    "total_revenue": 105.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 252 recorded 1 total trips with an average fare of $104.00, average trip distance of 10.16 miles, average tip of $0.00, and total revenue of $105.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 183,
+    "zone_id": 200,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 55.5,
+    "total_revenue": 57.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 200 recorded 1 total trips with an average fare of $55.50, average trip distance of 14.71 miles, average tip of $0.00, and total revenue of $57.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 184,
+    "zone_id": 182,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 40.5,
+    "total_revenue": 42.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 182 recorded 1 total trips with an average fare of $40.50, average trip distance of 10.20 miles, average tip of $0.00, and total revenue of $42.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 185,
+    "zone_id": 35,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 18.5,
+    "total_revenue": 20.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 35 recorded 1 total trips with an average fare of $18.50, average trip distance of 1.70 miles, average tip of $0.00, and total revenue of $20.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 186,
+    "zone_id": 128,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 58.5,
+    "total_revenue": 60.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 128 recorded 1 total trips with an average fare of $58.50, average trip distance of 2.70 miles, average tip of $0.00, and total revenue of $60.00."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 187,
+    "zone_id": 92,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 24.7,
+    "total_revenue": 43.08,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 92 recorded 1 total trips with an average fare of $24.70, average trip distance of 5.93 miles, average tip of $9.94, and total revenue of $43.08."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 188,
+    "zone_id": 51,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 62.5,
+    "total_revenue": 70.94,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 51 recorded 1 total trips with an average fare of $62.50, average trip distance of 20.30 miles, average tip of $0.00, and total revenue of $70.94."
+  },
+  {
+    "table": "gold.taxi_kpis",
+    "row_id": 189,
+    "zone_id": 149,
+    "pickup_date": "2024-01-01",
+    "total_trips": 1,
+    "avg_fare": 25.5,
+    "total_revenue": 27.0,
+    "summary": "On 2024-01-01, NYC Taxi Pickup Zone 149 recorded 1 total trips with an average fare of $25.50, average trip distance of 5.50 miles, average tip of $0.00, and total revenue of $27.00."
+  }
+]
